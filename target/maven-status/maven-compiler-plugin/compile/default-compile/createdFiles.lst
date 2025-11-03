@@ -1,0 +1,10 @@
+com/example/poker/dto/EstadoJuegoDTO.class
+com/example/poker/service/JuegoService.class
+com/example/poker/model/Dealer.class
+com/example/poker/PokerApplication.class
+com/example/poker/model/Player.class
+com/example/poker/model/Baraja.class
+com/example/poker/model/Carta.class
+com/example/poker/controller/JuegoController.class
+com/example/poker/model/EvaluadorMano$ResultadoMano.class
+com/example/poker/model/EvaluadorMano.class

@@ -1,0 +1,9 @@
+/home/xoan/Escritorio/app/poker-backend/src/main/java/com/example/poker/model/Carta.java
+/home/xoan/Escritorio/app/poker-backend/src/main/java/com/example/poker/service/JuegoService.java
+/home/xoan/Escritorio/app/poker-backend/src/main/java/com/example/poker/model/Player.java
+/home/xoan/Escritorio/app/poker-backend/src/main/java/com/example/poker/model/Baraja.java
+/home/xoan/Escritorio/app/poker-backend/src/main/java/com/example/poker/model/Dealer.java
+/home/xoan/Escritorio/app/poker-backend/src/main/java/com/example/poker/PokerApplication.java
+/home/xoan/Escritorio/app/poker-backend/src/main/java/com/example/poker/model/EvaluadorMano.java
+/home/xoan/Escritorio/app/poker-backend/src/main/java/com/example/poker/dto/EstadoJuegoDTO.java
+/home/xoan/Escritorio/app/poker-backend/src/main/java/com/example/poker/controller/JuegoController.java
